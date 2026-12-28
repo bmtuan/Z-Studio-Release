@@ -1,5 +1,18 @@
 # Changelog
 
+## v0.3.0 — 2026-12-28
+
+**Claude xem và sửa từng cảnh**
+- Bấm vào một cảnh đã quay, chọn Claude xem và sửa. Claude xem hình của cảnh đó cùng cảnh liền trước, liền sau và ảnh nhân vật. Thấy lỗi thì viết lại lệnh và quay lại (tốn một video), không thấy lỗi thì giữ nguyên.
+- Ghi lỗi vào ô ghi chú trước khi bấm thì Claude kiểm tra đúng lỗi đó.
+
+**Tài khoản Muse**
+- Tài khoản đã hết hạn mức hoặc hết giây video thì không gửi gì nữa, kể cả ảnh, và mở lại chương trình vẫn nhớ. Vừa nạp thêm thì bấm Kiểm tra, hoặc chọn Cho gửi lại trong menu của tài khoản.
+- Thêm nút xoá ở từng dòng tài khoản.
+
+**Sửa lỗi**
+- Không nối được máy Muse (Máy ảo không thức dậy) thì ảnh và cảnh chuyển sang tài khoản khác, không báo "Không tạo được" và không phải chờ lâu mới thử lại.
+
 ## v0.2.9 — 2026-12-28
 
 **Đóng phim ngay**
