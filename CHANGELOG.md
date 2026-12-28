@@ -1,5 +1,16 @@
 # Changelog
 
+## v0.2.5 — 2026-12-28
+
+**Nhiều phim cùng lúc**
+- Các phim không còn xếp hàng chờ nhau: phim nào xong kịch bản thì vẽ ảnh và quay luôn, mỗi phim dùng các tài khoản Muse riêng.
+- Số luồng mỗi phim tự nhập trong Cài đặt, từ 1 đến 500 (trước đây tối đa 20). Cài mới mặc định là 20, máy đã cài giữ số đang đặt.
+
+**Khi Muse giới hạn kết nối (lỗi 429)**
+- Ảnh hoặc cảnh tự chuyển sang tài khoản khác, không còn báo "Không tạo được" vì lỗi này. Phim đang kẹt vì nó sẽ tự vẽ lại.
+- Nhiều tài khoản cùng bị chặn thì công cụ tạm nghỉ, báo giờ chạy tiếp, rồi tăng dần số luồng trở lại.
+- Ảnh vẽ hai bước không còn phải chờ đúng tài khoản đã vẽ bước đầu.
+
 ## v0.2.4 — 2026-12-28
 
 **Tài khoản Muse**
