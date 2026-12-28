@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.2.3 — 2026-12-28
+
+**Số luồng**
+- Số luồng trong Cài đặt giờ tính riêng cho từng phim, các phim chạy cùng lúc không phải chia nhau.
+- Mỗi luồng là một tài khoản Muse, mỗi tài khoản tạo một ảnh hoặc một cảnh mỗi lúc. Muốn chạy đủ số luồng thì bật ít nhất bấy nhiêu tài khoản ở trang Tài khoản Muse.
+- Ảnh tham chiếu đang vẽ dở được vẽ tiếp trước, và không còn chặn các ảnh khác.
+
 ## v0.2.2 — 2026-12-28
 
 **Làm phim**
