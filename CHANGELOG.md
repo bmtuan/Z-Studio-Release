@@ -1,5 +1,16 @@
 # Changelog
 
+## v0.2.0 — 2026-12-28
+
+**Tài khoản Muse**
+- Trang quản lý mới, dùng được với hàng nghìn tài khoản: nhập nhiều file cookie một lúc, lọc theo tình trạng, chọn nhiều tài khoản rồi bật quay, kiểm tra hoặc xoá cùng lúc.
+- Xem hạn mức tuần và số token bổ sung còn lại của từng tài khoản.
+- Đếm số giây video mỗi tài khoản đã tạo trong 7 ngày (mặc định tối đa 100 giây, sửa được) và chỉ giao cảnh cho tài khoản còn đủ giây.
+
+**Thư mục phim**
+- Mỗi kịch bản có một thư mục riêng, gồm `dau vao` (kịch bản, ảnh tham chiếu) và `dau ra` (từng cảnh, phim hoàn chỉnh, thumbnail, mô tả).
+- File được chép vào ngay trong lúc làm phim. Cần chọn Thư mục lưu phim trong Cài đặt.
+
 ## v0.1.0 — 2026-12-27
 
 Bản phát hành đầu tiên của Z Studio cho Windows.
