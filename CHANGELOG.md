@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.2.6 — 2026-12-28
+
+**Chạy trên trình duyệt**
+- Có thêm lối tắt **Z Studio Web** ở màn hình nền và menu Start: mở Z Studio trong trình duyệt thay cho cửa sổ ứng dụng. Phim, tài khoản Muse và license dùng chung với ứng dụng.
+- Giữ cửa sổ dòng lệnh đi kèm mở khi làm phim, đóng nó là tắt công cụ. Đóng thẻ trình duyệt thì phim vẫn chạy.
+- Ứng dụng và bản web không chạy cùng lúc. Đang mở một bên thì đóng lại trước khi mở bên kia.
+- Trên trình duyệt không tự cập nhật: mở ứng dụng Z Studio để cập nhật, hoặc tải bộ cài mới.
+
 ## v0.2.5 — 2026-12-28
 
 **Nhiều phim cùng lúc**
