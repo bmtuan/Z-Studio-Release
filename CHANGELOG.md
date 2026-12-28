@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.2.4 — 2026-12-28
+
+**Tài khoản Muse**
+- Không cần bật quay nữa: công cụ tự chọn trong mọi tài khoản còn dùng được, bỏ qua tài khoản lỗi cookie hoặc hết hạn mức. Tài khoản nào không muốn dùng thì xoá khỏi danh sách.
+- Thumbnail cũng tự chọn tài khoản đang rảnh, không còn phụ thuộc một tài khoản mặc định.
+- Ảnh tham chiếu đang vẽ dở không còn bị kẹt khi tài khoản của nó hết hạn mức hoặc lỗi cookie.
+- Góc dưới bên trái hiện số tài khoản còn dùng được. Cài đặt báo rõ khi số luồng nhiều hơn số tài khoản.
+
 ## v0.2.3 — 2026-12-28
 
 **Số luồng**
