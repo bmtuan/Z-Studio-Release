@@ -1,5 +1,17 @@
 # Changelog
 
+## v0.2.9 — 2026-12-28
+
+**Đóng phim ngay**
+- Đóng phim hoặc đóng cả ô không còn phải bấm Dừng rồi chờ: phim đang chạy dừng và đóng luôn. Ảnh, cảnh đang tạo dở trên Muse vẫn tính hạn mức nhưng không lấy về nữa.
+
+**Quay lại theo ghi chú**
+- Nhân vật, bối cảnh, đồ vật bạn thêm vào cảnh qua ghi chú giờ được gửi kèm ảnh tham chiếu, không còn bị lệch mặt vì chỉ tả bằng chữ. Chỉ cần viết tên trong ghi chú.
+- Cảnh đã bị lệch mặt từ trước: ghi chú lại rồi bấm Quay lại theo ghi chú.
+
+**Sửa lỗi**
+- Muse trục trặc tạm thời lúc nhận ảnh mẫu (Lỗi gửi: HTTP 502) thì cảnh tự gửi lại, không báo "Không tạo được" ngay.
+
 ## v0.2.8 — 2026-12-28
 
 **Xem video đang tạo trên Muse**
