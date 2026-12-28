@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.2.7 — 2026-12-28
+
+**Video bị treo**
+- Video quá 10 phút chưa về thì công cụ tự gửi lệnh mới, ưu tiên tài khoản Muse khác (trước đây chờ 45 phút). Lệnh cũ vẫn được theo dõi, video nào về trước thì dùng.
+- Tài khoản mất kết nối không còn làm cảnh nằm "Đang tạo" mãi.
+- Nếu cả hai lệnh đều ra video thì cảnh đó tốn giây video ở cả hai tài khoản.
+
 ## v0.2.6 — 2026-12-28
 
 **Chạy trên trình duyệt**
