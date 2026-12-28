@@ -1,5 +1,14 @@
 # Changelog
 
+## v0.2.2 — 2026-12-28
+
+**Làm phim**
+- Mỗi phim có thư mục lưu riêng, chọn ngay trên màn hình bắt đầu. Đổi thư mục ở phim này không ảnh hưởng phim khác.
+- File chủ đề và skill đang chọn giữ riêng theo từng phim, chuyển qua lại giữa các phim không bị lẫn.
+
+**Tài khoản Muse**
+- Nhập được file JSON gộp nhiều tài khoản: một file nhập hết, giữ tên ghi trong file.
+
 ## v0.2.1 — 2026-12-28
 
 **Tài khoản Muse**
