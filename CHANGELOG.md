@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.2.1 — 2026-12-28
+
+**Tài khoản Muse**
+- Tự nhận ra khi Muse báo tài khoản đã hết lượt tạo video 7 ngày: tài khoản được đánh dấu, không nhận thêm cảnh, và cảnh bị từ chối chuyển sang tài khoản khác.
+- Trang Tài khoản Muse ghi rõ tài khoản nào hết lượt và ngày giờ dùng lại được. Tài khoản đó vẫn vẽ được ảnh.
+- Đánh dấu tự bỏ sau 7 ngày. Muốn thử lại sớm hơn thì chọn "Đặt lại giây video".
+
 ## v0.2.0 — 2026-12-28
 
 **Tài khoản Muse**
