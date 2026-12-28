@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.3.1 — 2026-12-28
+
+**Tài khoản Muse**
+- Xuất nhiều tài khoản một lúc ra một file: tích chọn các tài khoản rồi bấm Xuất, hoặc không chọn dòng nào để xuất mọi tài khoản đang hiện trong bộ lọc. Sang máy khác bấm Nhập tài khoản rồi chọn file đó.
+- File có cookie đăng nhập, ai có file đều vào được các tài khoản, nên hãy giữ kín.
+
 ## v0.3.0 — 2026-12-28
 
 **Claude xem và sửa từng cảnh**
