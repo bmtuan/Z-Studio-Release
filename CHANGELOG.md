@@ -1,5 +1,14 @@
 # Changelog
 
+## v0.2.8 — 2026-12-28
+
+**Xem video đang tạo trên Muse**
+- Bấm vào cảnh đang tạo sẽ thấy mục **Lệnh trên Muse**: tài khoản nào đang tạo, mã lệnh và đã chờ mấy phút.
+- Nút **Mở trình duyệt** mở muse.ai trong cửa sổ Chrome (hoặc Edge) riêng, đăng nhập sẵn đúng tài khoản đó để xem vì sao lâu. Chỉ nên xem, đừng đăng xuất trong cửa sổ này.
+
+**Video bị treo**
+- Video quá 6 phút chưa về thì gửi lệnh mới ở tài khoản khác (trước đây 10 phút). Lệnh cũ vẫn được theo dõi, video nào về trước thì dùng.
+
 ## v0.2.7 — 2026-12-28
 
 **Video bị treo**
