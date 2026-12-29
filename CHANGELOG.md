@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.3.2 — 2026-12-29
+
+**Tài khoản Muse**
+- Thêm Đặt lại Muse, trong menu của từng tài khoản hoặc khi tích chọn nhiều tài khoản. Muse xoá vĩnh viễn chat, file (cả video chưa tải về) và nhiệm vụ trên muse.ai, không lấy lại được. Phim và ảnh đã tải về máy vẫn còn. Tài khoản đang có việc được bỏ qua.
+- Tài khoản bị Muse chặn tạo video theo quốc gia hoặc khu vực được ghi là Cần đặt lại Muse và không nhận việc nữa, cảnh đang làm chuyển sang tài khoản khác. Nếu bị ghi nhầm thì chọn Cho gửi lại trong menu của tài khoản.
+- Thêm nút hình quả địa cầu ở từng dòng để mở muse.ai trong cửa sổ trình duyệt riêng, đăng nhập sẵn bằng tài khoản đó.
+
 ## v0.3.1 — 2026-12-28
 
 **Tài khoản Muse**
